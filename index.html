@@ -117,6 +117,11 @@
             color: var(--text3); font-size: 0.75rem; letter-spacing: 0.05em;
         }
         #site-footer .foot-sep { color: var(--amber); }
+        #site-footer .foot-disclaimer {
+            flex: 0 0 100%; box-sizing: border-box; margin-bottom: 0.6rem;
+            padding: 0 max(0px, calc(50% - 36ch));
+            color: var(--text2); text-align: center; line-height: 1.7; letter-spacing: 0.02em;
+        }
         .nav-links { display: flex; gap: 2rem; list-style: none; }
         .nav-links a {
             color: var(--text2); text-decoration: none; font-size: 0.85rem;
@@ -2581,6 +2586,7 @@
 
 <!-- ══ FOOTER ═══════════════════════════════ -->
 <footer id="site-footer">
+    <p class="foot-disclaimer">The views and the content shared here are my own and do not represent the views, positions or products of Space42. This is my personal website and is not affiliated with, sponsored by, or endorsed by Space42.</p>
     <span>© 2026 Pavan Muguda Sanjeevamurthy</span>
     <span class="foot-sep">·</span>
     <span>Built with vanilla JS + Three.js</span>
